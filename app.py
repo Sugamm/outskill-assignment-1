@@ -28,7 +28,7 @@ if "current_chat_id" not in st.session_state:
 if "messages" not in st.session_state:
     st.session_state.messages = []
 if "api_key" not in st.session_state:
-    st.session_state.api_key = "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"
+    st.session_state.api_key = "<your-api-key>"
 
 def get_chat_filename(chat_id):
     """Generate filename for a chat ID"""
